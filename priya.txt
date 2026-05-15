@@ -1,0 +1,1 @@
+kathir created stockbot in chatbot class
